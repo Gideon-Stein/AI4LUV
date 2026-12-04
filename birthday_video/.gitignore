@@ -1,0 +1,10 @@
+# downloaded tools: Piper venv + voice models, Rhubarb (see README to reinstall)
+tools/
+# node deps and render output
+video/node_modules/
+video/out/
+# intermediate audio (rebuilt by audio/build_audio.py) and first-draft experiments
+audio/gen/
+audio/*.wav
+audio/*.json
+audio/*.txt
